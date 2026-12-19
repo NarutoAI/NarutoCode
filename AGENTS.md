@@ -4,7 +4,7 @@
 
 ## 架构
 
-- 后端：.NET 10 + Clean Architecture
+- 后端：.NET 11 + Clean Architecture
 - AI框架使用Microsoft.Agents.AI
 
 ## 项目开发约定
